@@ -1,0 +1,16 @@
+[project]
+name = "bspricer"
+version = "0.1.0"
+description = "Black-Scholes option pricer from first principles, cross-validated with binomial trees and Monte Carlo"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["bspricer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
